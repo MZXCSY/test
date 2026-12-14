@@ -75,6 +75,8 @@ public abstract class Animal implements Cell {
     public int getActionIntent(Cell cell) {
         Random rnd = new Random();
         if (cell.isRabbit()) {
+            int i = 1;
+            i++;
             return rnd.nextBoolean() ? MOVE : GIVE_BIRTH;
         }
         return rnd.nextInt(3);
