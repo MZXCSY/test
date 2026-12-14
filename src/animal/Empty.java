@@ -37,6 +37,7 @@ public class Empty implements Cell {
     }
 
     public int getActionIntent(Cell cell) {
+        int i = 1;
         return -1;
     }
 
